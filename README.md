@@ -9,3 +9,6 @@ This is where I keep notes on projects, tools, and things I learn along the way.
 ## GitHub Stats
 
 <img src="https://github.paimons.cn/api?username=ccpopy&show_icons=true&hide_border=true" alt="ccpopy's GitHub stats" />
+
+## Buy Me a Coffee
+[爱发电](https://afdian.com/a/ccpopy)
